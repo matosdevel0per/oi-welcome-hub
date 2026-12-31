@@ -1,0 +1,40 @@
+export const site = {
+  name: 'bya', tagline: 'Tudo o que seu servidor precisa, com o carinho e cuidado da bya.',
+  users: '2.801.900', communities: '22.182',
+  links: { add: 'https://bya.lat/adicionar', dashboard: 'https://bya.lat/dashboard/servers', support: 'https://discord.gg/bya', partner: 'https://insignias.lat/', sell: 'https://insignias.lat/painel/anunciar' },
+  hero: { title: 'a bya é muito mais que um bot.', accent: 'uma parceira para sua comunidade.' },
+  integrations: [
+    {name:'Spotify', detail:'Busque por músicas, artistas e álbuns. Compartilhe suas descobertas com o servidor.', symbol:'◉', tone:'spotify'},
+    {name:'YouTube', detail:'Compartilhe vídeos e músicas. Traga o que você acompanha para a conversa.', symbol:'▶', tone:'youtube'},
+    {name:'Twitch', detail:'Acompanhe criadores e transmissões. Conecte o chat ao que acontece nas lives.', symbol:'♧', tone:'twitch'},
+    {name:'Instagram', detail:'Veja e compartilhe publicações e perfis. Suas redes sociais junto da comunidade.', symbol:'◎', tone:'instagram'},
+    {name:'SoundCloud', detail:'Descubra faixas e novos artistas. Leve suas músicas favoritas para o Discord.', symbol:'☁', tone:'soundcloud'},
+    {name:'TikTok', detail:'Encontre perfis e vídeos. Compartilhe os momentos que viram assunto no chat.', symbol:'♪', tone:'tiktok'},
+  ],
+  features: [
+    ['Assistente Bya','Encontre configurações e prepare mudanças com a assistente da sua dashboard.'],
+    ['Personalização','Deixe mensagens, painéis e o perfil da Bya com a identidade da sua comunidade.'],
+    ['Diversão','Jogos e comandos para puxar conversa e animar os momentos no chat.'],
+    ['Interações','Abraços, beijos e outras reações para interagir com seus amigos.'],
+    ['Contadores','Acompanhe sua comunidade com contadores de membros e atividade.'],
+    ['Registros','Acompanhe mensagens, moderação e mudanças do servidor em canais de registro.'],
+    ['Avatar e banner','Veja avatares e banners dos membros, com acesso à imagem em tamanho completo.'],
+    ['Lembretes','Organize sua rotina com lembretes direto no Discord.'],
+    ['Tickets','Organize o atendimento com painéis, formulários e canais privados para sua equipe.'],
+    ['Boas-vindas','Receba novos membros com mensagens e regras de entrada para sua comunidade.'],
+    ['Templates','Prepare a estrutura do seu servidor com modelos de canais, cargos e painéis.'],
+    ['Mensagens personalizadas','Crie mensagens com embeds e confira a prévia antes de publicar no servidor.'],
+  ],
+  communitiesPreview: [['Solar Trades','12.199'],['Bispo – Finalboss','10.350'],['REVOADA | AUTOMÁTICA','107.733'],['eFootball Brasil','49.559']],
+  faqs: [
+    ['Como adiciono a Bya?','Clique em “Adicionar ao Discord”, escolha seu servidor e confira as permissões na tela do Discord. Você precisa ter permissão para gerenciar o servidor.'],
+    ['Preciso pagar para começar?','Não. Você pode começar com os recursos gratuitos. O Premium oferece recursos adicionais de personalização para a comunidade.'],
+    ['Onde encontro suporte?','Entre no servidor de suporte pelo botão nesta seção. A comunidade e a equipe podem ajudar você a configurar a Bya.'],
+  ],
+} as const;
+export const commands = [
+ {name:'app',category:'Configuração',description:'Abre o painel de configuração'}, {name:'bump',category:'Configuração',description:'Divulgue seu servidor no Discovery'}, {name:'help',category:'Configuração',description:'Lista comandos e sistemas da Bya'}, {name:'mensagem',category:'Configuração',description:'Compõe mensagens pelo PEditor'},
+ ...site.integrations.map(i=>({name:i.name.toLowerCase(),category:'Integrações',description:i.detail})),
+ ...site.features.map(([name,description])=>({name:name.toLowerCase().replaceAll(' ','-'),category:'Recursos',description})),
+ {name:'ban',category:'Moderação',description:'Gerencie a moderação da sua comunidade'},
+];

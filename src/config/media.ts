@@ -1,0 +1,10 @@
+import avatar from '@/assets/avatar.asset.json';
+import mascot from '@/assets/mascot.asset.json';
+import banner from '@/assets/banner.asset.json';
+import botAvatar from '@/assets/bot-avatar.asset.json';
+import album from '@/assets/album.asset.json';
+import analytics from '@/assets/analytics.asset.json';
+import luna from '@/assets/luna.asset.json';
+import alex from '@/assets/alex.asset.json';
+import nina from '@/assets/nina.asset.json';
+export const media = {avatar:avatar.url,mascot:mascot.url,banner:banner.url,botAvatar:botAvatar.url,album:album.url,analytics:analytics.url,people:[luna.url,alex.url,nina.url]};

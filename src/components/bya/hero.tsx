@@ -1,0 +1,3 @@
+import { site } from '@/config/site';
+import { AddButton, DashboardButton, Avatar } from './shared';
+export function Hero(){return <section className="hero" id="inicio"><div className="hero-text"><h1>{site.hero.title}<span>{site.hero.accent}</span></h1><p>{site.tagline}</p><div className="hero-actions"><AddButton/><DashboardButton/></div><div className="social-proof">Cuidando de <strong>{site.users}</strong> usuários em <strong>{site.communities}</strong> comunidades</div><div className="community-strip">{site.communitiesPreview.map(([name,count],i)=><div className="mini-community" key={name}><Avatar name={name} index={i}/><div><b>{name}</b><span>{count} membros</span></div></div>)}</div></div></section>}

@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Preserve TanStack Start, React, TypeScript and Vite for compatible routing and deployment.
+- Keep the editable identity, copy, catalog and external destinations in src/config; section components live in src/components/bya to make rebranding independent of layout.
+- Dashboard examples are client-side demonstrations, not Discord administration; identify them as previews and keep real service destinations explicit.
+- Store authorized imported media using Lovable asset pointers rather than hotlinking the reference's media.
